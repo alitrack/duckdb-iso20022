@@ -2,8 +2,8 @@
 # Required by extension-ci-tools even for pure-Rust (cargo) extensions.
 # See: https://github.com/duckdb/extension-ci-tools
 
-duckdb_extension_load(x12
+duckdb_extension_load(iso20022
 	LOAD_TESTS
-	GIT_URL https://github.com/alitrack/duckdb-x12
+	GIT_URL https://github.com/alitrack/duckdb-iso20022
 	GIT_TAG main
 )
